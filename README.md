@@ -1,16 +1,25 @@
-## Hi there 👋
+# Abdeslam Jamai
 
-<!--
-**a-jamai/a-jamai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Professor of Sociolinguistics\
+Ibn Zohr University, Agadir. Morocco\
+Books, Textbooks and Study Apps\
+Free to read, download and share
 
-Here are some ideas to get you started:
+**Website:** https://a-jamai.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Books
+**Language Use and Maintenance of Non-indigenous Minorities: The British-Moroccans** (2nd ed., 2026)\
+[Read online](https://a-jamai.github.io/british-moroccans/) · [PDF](https://doi.org/10.5281/zenodo.25499443) · [Survey data](https://doi.org/10.5281/zenodo.24065318)
+
+## Courses
+**Introduction to Linguistics 1**: textbook, lessons and multiple-choice exercises, as offline apps\
+[Course page](https://a-jamai.github.io/linguistics-1/)
+
+**Introduction to Sociolinguistics: Language in Society**: textbook, lessons and multiple-choice exercises, as offline apps\
+[Course page](https://a-jamai.github.io/sociolinguistics/)
+
+## Call for chapters
+**AI in Academia and Education**: open-access edited volume, proposals due 15 March 2027\
+[Read the call](https://a-jamai.github.io/call-for-chapters/)
+
+All works are open access under CC BY 4.0.
