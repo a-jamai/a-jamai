@@ -11,6 +11,9 @@ Free to read, download and share
 **Language Use and Maintenance of Non-indigenous Minorities: The British-Moroccans** (2nd ed., 2026)\
 [Read online](https://a-jamai.github.io/british-moroccans/) · [PDF](https://doi.org/10.5281/zenodo.25499443) · [Survey data](https://doi.org/10.5281/zenodo.24065318)
 
+**Usage et maintien des langues chez les minorités non autochtones : les Britanno-Marocains** (French edition, 2026)\
+[Lire en ligne](https://a-jamai.github.io/britanno-marocains/) · [PDF](https://doi.org/10.5281/zenodo.25761375)
+
 ## Courses
 **Introduction to Sociolinguistics: Language in Society**: textbook, lessons and multiple-choice exercises, as offline apps\
 [Course page](https://a-jamai.github.io/sociolinguistics/)
