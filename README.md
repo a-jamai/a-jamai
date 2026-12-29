@@ -15,6 +15,9 @@ Free to read, download and share
 **Introduction to Linguistics 1**: textbook, lessons and multiple-choice exercises, as offline apps\
 [Course page](https://a-jamai.github.io/linguistics-1/)
 
+**Introduction to Linguistics 2**: textbook, lessons and multiple-choice exercises, as offline apps\
+[Course page](https://a-jamai.github.io/linguistics-2/)
+
 **Introduction to Sociolinguistics: Language in Society**: textbook, lessons and multiple-choice exercises, as offline apps\
 [Course page](https://a-jamai.github.io/sociolinguistics/)
 
